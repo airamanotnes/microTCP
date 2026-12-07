@@ -102,3 +102,10 @@ test/fault_test.py     UDP proxy injecting controlled packet faults
 Original microTCP teaching framework: Manolis Surligas and upstream contributors (2015–2017); original Docker template also credited Antonios Chariton. Original CS-335 implementation: the two student collaborators who authored the submitted project. This archive is a subsequently revised version, not the original submission. Preserve the actual team attribution when publishing; confirm permission from both collaborators and applicable course rules before making it public.
 
 The original GPL-3.0-or-later notices and `COPYING` are retained. The revisions are distributed under the same license. No original Git history, student-ID-bearing report, editor metadata or prebuilt executables are included in this archive.
+
+## Contributors
+
+- Maria Sentona
+- Katerina Karintzi
+
+Originally developed as a team project for CS-335 (Computer Networks), University of Crete.
